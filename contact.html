@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Strike a Chord – Contact</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header">
+      <h1>♫ Strike a Chord ♫</h1>
+    </header>
+    
+  <nav class="topnav">
+    <ul>
+      <li><a href="index.html" class="">Home</a></li>
+      <li><a href="lessons.html" class="">Lessons</a></li>
+      <li><a href="#">Instructors</a></li>
+      <li><a href="#">Rentals</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+    <main>
+      <section class="panel contact">
+        <h2>Contact Us</h2>
+        <form>
+          <label>Name<input type="text" required></label>
+          <label>Email<input type="email" required></label>
+          <label>Message<textarea rows="6" required></textarea></label>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Strike a Chord</p>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

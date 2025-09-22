@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Strike a Chord – Home</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header">
+      <h1>♫ Strike a Chord ♫</h1>
+    </header>
+    
+  <nav class="topnav">
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="lessons.html" class="">Lessons</a></li>
+      <li><a href="#">Instructors</a></li>
+      <li><a href="#">Rentals</a></li>
+      <li><a href="contact.html" class="">Contact</a></li>
+    </ul>
+  </nav>
+
+    <main>
+      <section class="panel hero">
+        <img src="images/banner.jpg" alt="Music notes banner">
+      </section>
+      <section class="panel welcome">
+        <p>Welcome to Strike a Chord. We are a local music store, specializing in lessons and rental equipment. Our mission is to provide world-class instruction with each music lesson.</p>
+        <p>We provide lessons for several musical instruments, including piano, guitar, and violin. Your first two lessons are <strong>FREE</strong>. Contact us today to get started!</p>
+      </section>
+      <section class="panel lessons">
+        <h2>Private Lessons</h2>
+        <p>We make learning music fun! We offer private lessons for piano, guitar, and violin. Contact us today to schedule your first lesson for free!</p>
+        <ul>
+          <li>Dedicated and Professional Instructors</li>
+          <li>No Long-Term Contracts</li>
+          <li>Flexible Schedule</li>
+          <li>Spring and Winter Performances</li>
+          <li>Summer Camps</li>
+        </ul>
+        <div class="lesson-row">
+          <article>
+            <img src="images/piano.jpg" alt="Piano lessons">
+            <h3>Piano Lessons</h3>
+          </article>
+          <article>
+            <img src="images/guitar.jpg" alt="Guitar lessons">
+            <h3>Guitar Lessons</h3>
+          </article>
+          <article>
+            <img src="images/violin.jpg" alt="Violin lessons">
+            <h3>Violin Lessons</h3>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Strike a Chord</p>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

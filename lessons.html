@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Strike a Chord – Lessons</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header">
+      <h1>♫ Strike a Chord ♫</h1>
+    </header>
+    
+  <nav class="topnav">
+    <ul>
+      <li><a href="index.html" class="">Home</a></li>
+      <li><a href="lessons.html" class="active">Lessons</a></li>
+      <li><a href="#">Instructors</a></li>
+      <li><a href="#">Rentals</a></li>
+      <li><a href="contact.html" class="">Contact</a></li>
+    </ul>
+  </nav>
+
+    <main>
+      <section class="panel lessons">
+        <h2>Our Programs</h2>
+        <div class="lesson-row">
+          <article>
+            <img src="images/piano.jpg" alt="Piano lessons">
+            <h3>Piano Lessons</h3>
+          </article>
+          <article>
+            <img src="images/guitar.jpg" alt="Guitar lessons">
+            <h3>Guitar Lessons</h3>
+          </article>
+          <article>
+            <img src="images/violin.jpg" alt="Violin lessons">
+            <h3>Violin Lessons</h3>
+          </article>
+        </div>
+        <h3>Studio Map</h3>
+        <div class="map">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29687.597784517556!2d-87.6687693!3d41.8781136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e2ca8f2db9a63%3A0x4d8e0f4ebf8a4b19!2sChicago%2C%20IL!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+            width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Strike a Chord</p>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
